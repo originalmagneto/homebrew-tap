@@ -1,6 +1,6 @@
 cask "chevron7" do
-  version "1.44.1"
-  sha256 "207e97b04f36f65ab878462803d6817f5a7420988219437b166f1fc083deec8a"
+  version "1.44.2"
+  sha256 "fa6d023ca94525c5f6606c6a17c868b8821b75137b27102afe144e2e00441ddd"
 
   url "https://github.com/originalmagneto/chevron7/releases/download/native-v#{version}/Chevron7.dmg"
   name "Chevron7"
